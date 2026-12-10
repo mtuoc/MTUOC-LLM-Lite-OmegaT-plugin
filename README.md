@@ -37,8 +37,7 @@ Connector de traducció automàtica per a **OmegaT 6.x** que permet connectar-se
    - **System Prompt / User Prompt:** Podeu deixar els valors per defecte o adaptar les instruccions de traducció.
 4. Premeu **Test Connection** per comprovar que el servidor respon correctament i feu clic a **OK** per desar els canvis.
 
-<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/a1df078f-7eee-4a93-b31d-9f85dc76e8fe" />
-
+<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/71e42664-1015-48db-994a-6a9104476c71" />
 
 ### Compilació des del codi font
 
@@ -88,7 +87,7 @@ Machine translation plugin for **OmegaT 6.x** that connects to any OpenAI-compat
    - **System Prompt / User Prompt:** Keep the default templates or customize the translation instructions.
 4. Click **Test Connection** to verify that the server responds properly and click **OK** to save your settings.
 
-<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/1d778ce5-1f1c-4809-a0c2-90e15623b98a" />
+<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/71e42664-1015-48db-994a-6a9104476c71" />
 
 
 ### Build from Source
@@ -140,7 +139,7 @@ Complemento de traducción automática para **OmegaT 6.x** que permite conectars
    - **System Prompt / User Prompt:** Puede dejar los valores por defecto o adaptar las instrucciones de traducción.
 4. Pulse **Test Connection** para comprobar que el servidor responde correctamente y haga clic en **OK** para guardar los cambios.
 
-<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/3e93ae88-0c87-4efc-824e-764e3e37f735" />
+<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/71e42664-1015-48db-994a-6a9104476c71" />
 
 
 ### Compilación desde el código fuente
